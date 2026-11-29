@@ -1,7 +1,7 @@
 {
   "dashboard_extras": {
     "contract_distribution": {
-      "as_of_utc": "2026-11-29T13:10:28.220209Z",
+      "as_of_utc": "2026-11-29T13:20:28.238791Z",
       "legs": {
         "mnqcont": {
           "controller": null,
@@ -169,7 +169,7 @@
       "unrealized_pnl_usd": null
     },
     "ops_health": {
-      "generated_at": "2026-11-29T13:10:02.062159+00:00",
+      "generated_at": "2026-11-29T13:20:02.024989+00:00",
       "legs": {
         "gateway": {
           "auth": {
@@ -177,7 +177,7 @@
             "expires": null,
             "state": "VALID"
           },
-          "bar_age_sec": 1.0,
+          "bar_age_sec": 2.2,
           "heartbeat_age_sec": null,
           "last_alert": null,
           "managed": true,
@@ -193,8 +193,8 @@
             "expires": "2026-12-31",
             "state": "EXPIRED"
           },
-          "bar_age_sec": 152259.1,
-          "heartbeat_age_sec": 151564.0,
+          "bar_age_sec": 152859.1,
+          "heartbeat_age_sec": 152164.0,
           "last_alert": "2026-11-27T19:04:01Z watchdog[[contract]] killed pid 2724819: no bar received for 699s",
           "managed": true,
           "position_state": "FLAT",
@@ -213,8 +213,8 @@
             "expires": "2026-12-31",
             "state": "EXPIRED"
           },
-          "bar_age_sec": 152988.9,
-          "heartbeat_age_sec": 152283.3,
+          "bar_age_sec": 153588.8,
+          "heartbeat_age_sec": 152883.3,
           "last_alert": "2026-11-27T18:52:01Z watchdog[t1] killed pid 2723814: no bar received for 708s",
           "managed": true,
           "position_state": "FLAT",
@@ -554,7 +554,7 @@
       }
     }
   },
-  "data_as_of_utc": "2026-11-29T12:55:28.400335Z",
+  "data_as_of_utc": "2026-11-29T13:05:28.414176Z",
   "equity_curve": [
     {
       "cum_pnl_usd": -1968.6,
@@ -632,7 +632,7 @@
     "submit_to_fill_ms_median": null,
     "submit_to_fill_ms_p95": null
   },
-  "generated_at_utc": "2026-11-29T13:10:28.400335Z",
+  "generated_at_utc": "2026-11-29T13:20:28.414176Z",
   "guardian_transitions": [],
   "latency_health": {
     "bars_sampled": 0,
