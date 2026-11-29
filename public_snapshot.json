@@ -1,7 +1,7 @@
 {
   "dashboard_extras": {
     "contract_distribution": {
-      "as_of_utc": "2026-11-29T23:10:28.326151Z",
+      "as_of_utc": "2026-11-29T23:20:28.741596Z",
       "legs": {
         "mnqcont": {
           "controller": null,
@@ -169,7 +169,7 @@
       "unrealized_pnl_usd": null
     },
     "ops_health": {
-      "generated_at": "2026-11-29T23:10:01.779608+00:00",
+      "generated_at": "2026-11-29T23:20:01.732864+00:00",
       "legs": {
         "gateway": {
           "auth": {
@@ -177,7 +177,7 @@
             "expires": null,
             "state": "VALID"
           },
-          "bar_age_sec": 1.2,
+          "bar_age_sec": 0.9,
           "heartbeat_age_sec": null,
           "last_alert": null,
           "managed": true,
@@ -193,8 +193,8 @@
             "expires": "2026-12-31",
             "state": "EXPIRED"
           },
-          "bar_age_sec": 188258.8,
-          "heartbeat_age_sec": 187563.7,
+          "bar_age_sec": 188858.8,
+          "heartbeat_age_sec": 188163.7,
           "last_alert": "2026-11-27T19:04:01Z watchdog[[contract]] killed pid 2724819: no bar received for 699s",
           "managed": true,
           "position_state": "FLAT",
@@ -202,7 +202,8 @@
           "reasons": [
             "AUTH_EXPIRED",
             "HEARTBEAT_STALE",
-            "PROCESS_DEAD"
+            "PROCESS_DEAD",
+            "RAW_BAR_STALE"
           ],
           "state": "HALTED",
           "stream_health": "STALE"
@@ -213,8 +214,8 @@
             "expires": "2026-12-31",
             "state": "EXPIRED"
           },
-          "bar_age_sec": 188988.6,
-          "heartbeat_age_sec": 188283.1,
+          "bar_age_sec": 189588.5,
+          "heartbeat_age_sec": 188883.0,
           "last_alert": "2026-11-27T18:52:01Z watchdog[t1] killed pid 2723814: no bar received for 708s",
           "managed": true,
           "position_state": "FLAT",
@@ -222,7 +223,8 @@
           "reasons": [
             "AUTH_EXPIRED",
             "HEARTBEAT_STALE",
-            "PROCESS_DEAD"
+            "PROCESS_DEAD",
+            "RAW_BAR_STALE"
           ],
           "state": "HALTED",
           "stream_health": "STALE"
@@ -554,7 +556,7 @@
       }
     }
   },
-  "data_as_of_utc": "2026-11-29T22:55:28.502783Z",
+  "data_as_of_utc": "2026-11-29T23:05:29.011816Z",
   "equity_curve": [
     {
       "cum_pnl_usd": -1968.6,
@@ -632,7 +634,7 @@
     "submit_to_fill_ms_median": null,
     "submit_to_fill_ms_p95": null
   },
-  "generated_at_utc": "2026-11-29T23:10:28.502783Z",
+  "generated_at_utc": "2026-11-29T23:20:29.011816Z",
   "guardian_transitions": [],
   "latency_health": {
     "bars_sampled": 0,
