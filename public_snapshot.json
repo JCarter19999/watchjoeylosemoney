@@ -1,7 +1,7 @@
 {
   "dashboard_extras": {
     "contract_distribution": {
-      "as_of_utc": "2026-12-01T13:00:28.329816Z",
+      "as_of_utc": "2026-12-01T13:10:28.365666Z",
       "legs": {
         "mnqcont": {
           "controller": null,
@@ -169,7 +169,7 @@
       "unrealized_pnl_usd": null
     },
     "ops_health": {
-      "generated_at": "2026-12-01T13:00:02.188623+00:00",
+      "generated_at": "2026-12-01T13:10:02.128364+00:00",
       "legs": {
         "gateway": {
           "auth": {
@@ -177,7 +177,7 @@
             "expires": null,
             "state": "VALID"
           },
-          "bar_age_sec": 1.7,
+          "bar_age_sec": 2.3,
           "heartbeat_age_sec": null,
           "last_alert": null,
           "managed": true,
@@ -194,7 +194,7 @@
             "state": "VALID"
           },
           "bar_age_sec": 2.1,
-          "heartbeat_age_sec": 4.6,
+          "heartbeat_age_sec": 4.2,
           "last_alert": "2026-11-27T19:04:01Z watchdog[[contract]] killed pid 2724819: no bar received for 699s",
           "managed": true,
           "position_state": "FLAT",
@@ -210,7 +210,7 @@
             "state": "VALID"
           },
           "bar_age_sec": 2.1,
-          "heartbeat_age_sec": 3.5,
+          "heartbeat_age_sec": 2.7,
           "last_alert": "2026-11-27T18:52:01Z watchdog[t1] killed pid 2723814: no bar received for 708s",
           "managed": true,
           "position_state": "FLAT",
@@ -537,7 +537,7 @@
       },
       "mnq": {
         "avg_fill_price": null,
-        "current_price": 27341.25,
+        "current_price": 27274.0,
         "held_contract": null,
         "held_qty": 0,
         "instrument": "[contract]",
@@ -546,7 +546,7 @@
       }
     }
   },
-  "data_as_of_utc": "2026-12-01T12:45:28.510255Z",
+  "data_as_of_utc": "2026-12-01T12:55:28.548012Z",
   "equity_curve": [
     {
       "cum_pnl_usd": -1968.6,
@@ -624,7 +624,7 @@
     "submit_to_fill_ms_median": null,
     "submit_to_fill_ms_p95": null
   },
-  "generated_at_utc": "2026-12-01T13:00:28.510255Z",
+  "generated_at_utc": "2026-12-01T13:10:28.548012Z",
   "guardian_transitions": [],
   "latency_health": {
     "bars_sampled": 0,
