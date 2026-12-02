@@ -1,7 +1,7 @@
 {
   "dashboard_extras": {
     "contract_distribution": {
-      "as_of_utc": "2026-12-02T20:50:29.707013Z",
+      "as_of_utc": "2026-12-02T21:00:29.229500Z",
       "legs": {
         "mnqcont": {
           "controller": null,
@@ -169,7 +169,7 @@
       "unrealized_pnl_usd": null
     },
     "ops_health": {
-      "generated_at": "2026-12-02T20:50:02.063225+00:00",
+      "generated_at": "2026-12-02T21:00:02.205808+00:00",
       "legs": {
         "gateway": {
           "auth": {
@@ -177,7 +177,7 @@
             "expires": null,
             "state": "VALID"
           },
-          "bar_age_sec": 0.6,
+          "bar_age_sec": 0.0,
           "heartbeat_age_sec": null,
           "last_alert": null,
           "managed": true,
@@ -193,8 +193,8 @@
             "expires": "2026-12-31",
             "state": "VALID"
           },
-          "bar_age_sec": 2.0,
-          "heartbeat_age_sec": 1.8,
+          "bar_age_sec": 2.1,
+          "heartbeat_age_sec": 1.6,
           "last_alert": "2026-11-27T19:04:01Z watchdog[[contract]] killed pid 2724819: no bar received for 699s",
           "managed": true,
           "position_state": "FLAT",
@@ -209,11 +209,11 @@
             "expires": "2026-12-31",
             "state": "VALID"
           },
-          "bar_age_sec": 2.0,
-          "heartbeat_age_sec": 1.9,
+          "bar_age_sec": 2.1,
+          "heartbeat_age_sec": 3.4,
           "last_alert": "2026-11-27T18:52:01Z watchdog[t1] killed pid 2723814: no bar received for 708s",
           "managed": true,
-          "position_state": "[side] 3",
+          "position_state": "FLAT",
           "process": "RUNNING",
           "reasons": [],
           "state": "HEALTHY",
@@ -320,7 +320,8 @@
           -925.0,
           42.5,
           -49.5,
-          -90.5
+          -90.5,
+          -214.0
         ],
         "C3": [
           -92.0,
@@ -330,7 +331,8 @@
           -1047.75,
           -131.25,
           -223.25,
-          -264.25
+          -264.25,
+          -438.75
         ],
         "HOLD": [
           -168.0,
@@ -340,42 +342,43 @@
           -746.0,
           323.5,
           -427.5,
-          -704.5
+          -704.5,
+          -726.0
         ]
       },
-      "episodes": 8,
-      "hold_total_pts": -704.5,
+      "episodes": 9,
+      "hold_total_pts": -726.0,
       "unit": "points",
       "variants": {
         "C2": {
           "alt": {
-            "exits": 12,
-            "reentries": 11,
-            "total_pts": -1081.75,
-            "vs_hold_pts": -377.25,
+            "exits": 14,
+            "reentries": 13,
+            "total_pts": -1205.25,
+            "vs_hold_pts": -479.25,
             "worst_mark_pts": -1330.0
           },
           "pess": {
-            "exits": 12,
-            "reentries": 9,
-            "total_pts": -90.5,
-            "vs_hold_pts": 614.0,
+            "exits": 14,
+            "reentries": 11,
+            "total_pts": -214.0,
+            "vs_hold_pts": 512.0,
             "worst_mark_pts": -1330.0
           }
         },
         "C3": {
           "alt": {
-            "exits": 17,
-            "reentries": 14,
-            "total_pts": -405.75,
-            "vs_hold_pts": 298.75,
+            "exits": 20,
+            "reentries": 17,
+            "total_pts": -580.25,
+            "vs_hold_pts": 145.75,
             "worst_mark_pts": -1382.0
           },
           "pess": {
-            "exits": 15,
-            "reentries": 12,
-            "total_pts": -264.25,
-            "vs_hold_pts": 440.25,
+            "exits": 18,
+            "reentries": 15,
+            "total_pts": -438.75,
+            "vs_hold_pts": 287.25,
             "worst_mark_pts": -1381.0
           }
         }
@@ -537,7 +540,7 @@
       },
       "mnq": {
         "avg_fill_price": null,
-        "current_price": 27493.25,
+        "current_price": 27415.75,
         "held_contract": null,
         "held_qty": 0,
         "instrument": "[contract]",
@@ -546,7 +549,7 @@
       }
     }
   },
-  "data_as_of_utc": "2026-12-02T20:35:30.070282Z",
+  "data_as_of_utc": "2026-12-02T20:45:29.557580Z",
   "equity_curve": [
     {
       "cum_pnl_usd": -1968.6,
@@ -624,7 +627,7 @@
     "submit_to_fill_ms_median": null,
     "submit_to_fill_ms_p95": null
   },
-  "generated_at_utc": "2026-12-02T20:50:30.070282Z",
+  "generated_at_utc": "2026-12-02T21:00:29.557580Z",
   "guardian_transitions": [],
   "latency_health": {
     "bars_sampled": 0,
@@ -894,11 +897,11 @@
     "data_delayed": true,
     "execution_enabled": true,
     "guardian_state": "ARMED",
-    "in_position": true,
+    "in_position": false,
     "market_data_state": "LIVE",
-    "message": "In a T1 position (3 [contract]); holding to the RTH close, no stop by design.",
+    "message": "T1 traded and exited today; done until the next session.",
     "service_state": "ARMED",
-    "unrealized_pnl_usd": 261.0
+    "unrealized_pnl_usd": null
   },
   "warmup_replay": {
     "bars_replayed": 0,
