@@ -1,7 +1,7 @@
 {
   "dashboard_extras": {
     "contract_distribution": {
-      "as_of_utc": "2026-12-03T00:10:29.156658Z",
+      "as_of_utc": "2026-12-03T00:20:29.626644Z",
       "legs": {
         "mnqcont": {
           "controller": null,
@@ -169,7 +169,7 @@
       "unrealized_pnl_usd": null
     },
     "ops_health": {
-      "generated_at": "2026-12-03T00:10:02.555897+00:00",
+      "generated_at": "2026-12-03T00:20:02.320893+00:00",
       "legs": {
         "gateway": {
           "auth": {
@@ -193,8 +193,8 @@
             "expires": "2026-12-31",
             "state": "VALID"
           },
-          "bar_age_sec": 2.5,
-          "heartbeat_age_sec": 0.2,
+          "bar_age_sec": 2.3,
+          "heartbeat_age_sec": 4.6,
           "last_alert": "2026-11-27T19:04:01Z watchdog[[contract]] killed pid 2724819: no bar received for 699s",
           "managed": true,
           "position_state": "FLAT",
@@ -209,8 +209,8 @@
             "expires": "2026-12-31",
             "state": "VALID"
           },
-          "bar_age_sec": 2.5,
-          "heartbeat_age_sec": 0.2,
+          "bar_age_sec": 2.3,
+          "heartbeat_age_sec": 3.7,
           "last_alert": "2026-11-27T18:52:01Z watchdog[t1] killed pid 2723814: no bar received for 708s",
           "managed": true,
           "position_state": "FLAT",
@@ -540,7 +540,7 @@
       },
       "mnq": {
         "avg_fill_price": null,
-        "current_price": 27216.0,
+        "current_price": 27246.25,
         "held_contract": null,
         "held_qty": 0,
         "instrument": "[contract]",
@@ -549,7 +549,7 @@
       }
     }
   },
-  "data_as_of_utc": "2026-12-02T23:55:29.505216Z",
+  "data_as_of_utc": "2026-12-03T00:05:29.978991Z",
   "equity_curve": [
     {
       "cum_pnl_usd": -1968.6,
@@ -633,7 +633,7 @@
     "submit_to_fill_ms_median": null,
     "submit_to_fill_ms_p95": null
   },
-  "generated_at_utc": "2026-12-03T00:10:29.505216Z",
+  "generated_at_utc": "2026-12-03T00:20:29.978991Z",
   "guardian_transitions": [],
   "latency_health": {
     "bars_sampled": 0,
