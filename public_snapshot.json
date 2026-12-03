@@ -1,7 +1,7 @@
 {
   "dashboard_extras": {
     "contract_distribution": {
-      "as_of_utc": "2026-12-03T22:10:29.191406Z",
+      "as_of_utc": "2026-12-03T22:20:29.387559Z",
       "legs": {
         "mnqcont": {
           "controller": null,
@@ -169,7 +169,7 @@
       "unrealized_pnl_usd": null
     },
     "ops_health": {
-      "generated_at": "2026-12-03T22:10:02.061874+00:00",
+      "generated_at": "2026-12-03T22:20:02.019251+00:00",
       "legs": {
         "gateway": {
           "auth": {
@@ -177,7 +177,7 @@
             "expires": null,
             "state": "VALID"
           },
-          "bar_age_sec": 1.8,
+          "bar_age_sec": 1.9,
           "heartbeat_age_sec": null,
           "last_alert": null,
           "managed": true,
@@ -193,8 +193,8 @@
             "expires": "2026-12-31",
             "state": "VALID"
           },
-          "bar_age_sec": 602.0,
-          "heartbeat_age_sec": 3.2,
+          "bar_age_sec": 1202.0,
+          "heartbeat_age_sec": 2.8,
           "last_alert": "2026-12-03T16:06:04.083156+00:00 ENTRY FAILED 2026-12-03: not_filled:OrderStatus.REJECTED",
           "managed": true,
           "position_state": "FLAT",
@@ -209,8 +209,8 @@
             "expires": "2026-12-31",
             "state": "VALID"
           },
-          "bar_age_sec": 602.0,
-          "heartbeat_age_sec": 1.9,
+          "bar_age_sec": 1202.0,
+          "heartbeat_age_sec": 0.6,
           "last_alert": "2026-11-27T18:52:01Z watchdog[t1] killed pid 2723814: no bar received for 708s",
           "managed": true,
           "position_state": "FLAT",
@@ -549,7 +549,7 @@
       }
     }
   },
-  "data_as_of_utc": "2026-12-03T21:55:29.584849Z",
+  "data_as_of_utc": "2026-12-03T22:05:29.744236Z",
   "equity_curve": [
     {
       "cum_pnl_usd": -1968.6,
@@ -633,7 +633,7 @@
     "submit_to_fill_ms_median": null,
     "submit_to_fill_ms_p95": null
   },
-  "generated_at_utc": "2026-12-03T22:10:29.584849Z",
+  "generated_at_utc": "2026-12-03T22:20:29.744236Z",
   "guardian_transitions": [],
   "latency_health": {
     "bars_sampled": 0,
