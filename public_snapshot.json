@@ -1,7 +1,7 @@
 {
   "dashboard_extras": {
     "contract_distribution": {
-      "as_of_utc": "2026-12-04T20:50:29.466153Z",
+      "as_of_utc": "2026-12-04T21:00:29.906206Z",
       "legs": {
         "mnqcont": {
           "controller": null,
@@ -169,7 +169,7 @@
       "unrealized_pnl_usd": null
     },
     "ops_health": {
-      "generated_at": "2026-12-04T20:50:02.179924+00:00",
+      "generated_at": "2026-12-04T21:00:02.756103+00:00",
       "legs": {
         "gateway": {
           "auth": {
@@ -193,8 +193,8 @@
             "expires": "2026-12-31",
             "state": "VALID"
           },
-          "bar_age_sec": 2.1,
-          "heartbeat_age_sec": 0.9,
+          "bar_age_sec": 2.7,
+          "heartbeat_age_sec": 1.1,
           "last_alert": "2026-12-03T16:06:04.083156+00:00 ENTRY FAILED 2026-12-03: not_filled:OrderStatus.REJECTED",
           "managed": true,
           "position_state": "FLAT",
@@ -209,8 +209,8 @@
             "expires": "2026-12-31",
             "state": "VALID"
           },
-          "bar_age_sec": 2.1,
-          "heartbeat_age_sec": 4.9,
+          "bar_age_sec": 2.7,
+          "heartbeat_age_sec": 4.2,
           "last_alert": "2026-12-04T14:33:02.381971+00:00 ENTRY FAILED 2026-12-04: not_filled:OrderStatus.REJECTED",
           "managed": true,
           "position_state": "FLAT",
@@ -321,7 +321,8 @@
           42.5,
           -49.5,
           -90.5,
-          -214.0
+          -214.0,
+          -255.0
         ],
         "C3": [
           -92.0,
@@ -332,7 +333,8 @@
           -131.25,
           -223.25,
           -264.25,
-          -438.75
+          -438.75,
+          -479.75
         ],
         "HOLD": [
           -168.0,
@@ -343,42 +345,43 @@
           323.5,
           -427.5,
           -704.5,
-          -726.0
+          -726.0,
+          -1077.0
         ]
       },
-      "episodes": 9,
-      "hold_total_pts": -726.0,
+      "episodes": 10,
+      "hold_total_pts": -1077.0,
       "unit": "points",
       "variants": {
         "C2": {
           "alt": {
-            "exits": 14,
-            "reentries": 13,
-            "total_pts": -1205.25,
-            "vs_hold_pts": -479.25,
+            "exits": 16,
+            "reentries": 14,
+            "total_pts": -1301.0,
+            "vs_hold_pts": -224.0,
             "worst_mark_pts": -1330.0
           },
           "pess": {
-            "exits": 14,
+            "exits": 15,
             "reentries": 11,
-            "total_pts": -214.0,
-            "vs_hold_pts": 512.0,
+            "total_pts": -255.0,
+            "vs_hold_pts": 822.0,
             "worst_mark_pts": -1330.0
           }
         },
         "C3": {
           "alt": {
-            "exits": 20,
-            "reentries": 17,
-            "total_pts": -580.25,
-            "vs_hold_pts": 145.75,
+            "exits": 22,
+            "reentries": 18,
+            "total_pts": -676.0,
+            "vs_hold_pts": 401.0,
             "worst_mark_pts": -1382.0
           },
           "pess": {
-            "exits": 18,
+            "exits": 19,
             "reentries": 15,
-            "total_pts": -438.75,
-            "vs_hold_pts": 287.25,
+            "total_pts": -479.75,
+            "vs_hold_pts": 597.25,
             "worst_mark_pts": -1381.0
           }
         }
@@ -540,7 +543,7 @@
       },
       "mnq": {
         "avg_fill_price": null,
-        "current_price": 26929.25,
+        "current_price": 26924.25,
         "held_contract": null,
         "held_qty": 0,
         "instrument": "[contract]",
@@ -549,7 +552,7 @@
       }
     }
   },
-  "data_as_of_utc": "2026-12-04T20:35:29.817438Z",
+  "data_as_of_utc": "2026-12-04T20:45:30.378496Z",
   "equity_curve": [
     {
       "cum_pnl_usd": -1968.6,
@@ -633,7 +636,7 @@
     "submit_to_fill_ms_median": null,
     "submit_to_fill_ms_p95": null
   },
-  "generated_at_utc": "2026-12-04T20:50:29.817438Z",
+  "generated_at_utc": "2026-12-04T21:00:30.378496Z",
   "guardian_transitions": [],
   "latency_health": {
     "bars_sampled": 0,
