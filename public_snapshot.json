@@ -1,7 +1,7 @@
 {
   "dashboard_extras": {
     "contract_distribution": {
-      "as_of_utc": "2026-12-04T14:00:29.718691Z",
+      "as_of_utc": "2026-12-04T14:10:29.240260Z",
       "legs": {
         "mnqcont": {
           "controller": null,
@@ -169,7 +169,7 @@
       "unrealized_pnl_usd": null
     },
     "ops_health": {
-      "generated_at": "2026-12-04T14:00:02.379471+00:00",
+      "generated_at": "2026-12-04T14:10:02.076750+00:00",
       "legs": {
         "gateway": {
           "auth": {
@@ -177,7 +177,7 @@
             "expires": null,
             "state": "VALID"
           },
-          "bar_age_sec": 0.4,
+          "bar_age_sec": 2.1,
           "heartbeat_age_sec": null,
           "last_alert": null,
           "managed": true,
@@ -193,8 +193,8 @@
             "expires": "2026-12-31",
             "state": "VALID"
           },
-          "bar_age_sec": 2.3,
-          "heartbeat_age_sec": 0.8,
+          "bar_age_sec": 2.0,
+          "heartbeat_age_sec": 0.2,
           "last_alert": "2026-12-03T16:06:04.083156+00:00 ENTRY FAILED 2026-12-03: not_filled:OrderStatus.REJECTED",
           "managed": true,
           "position_state": "FLAT",
@@ -209,8 +209,8 @@
             "expires": "2026-12-31",
             "state": "VALID"
           },
-          "bar_age_sec": 2.3,
-          "heartbeat_age_sec": 4.1,
+          "bar_age_sec": 2.0,
+          "heartbeat_age_sec": 2.6,
           "last_alert": "2026-11-27T18:52:01Z watchdog[t1] killed pid 2723814: no bar received for 708s",
           "managed": true,
           "position_state": "FLAT",
@@ -540,7 +540,7 @@
       },
       "mnq": {
         "avg_fill_price": null,
-        "current_price": 27053.5,
+        "current_price": 27198.0,
         "held_contract": null,
         "held_qty": 0,
         "instrument": "[contract]",
@@ -549,7 +549,7 @@
       }
     }
   },
-  "data_as_of_utc": "2026-12-04T13:45:30.140362Z",
+  "data_as_of_utc": "2026-12-04T13:55:29.580120Z",
   "equity_curve": [
     {
       "cum_pnl_usd": -1968.6,
@@ -633,7 +633,7 @@
     "submit_to_fill_ms_median": null,
     "submit_to_fill_ms_p95": null
   },
-  "generated_at_utc": "2026-12-04T14:00:30.140362Z",
+  "generated_at_utc": "2026-12-04T14:10:29.580120Z",
   "guardian_transitions": [],
   "latency_health": {
     "bars_sampled": 0,
