@@ -1,7 +1,7 @@
 {
   "dashboard_extras": {
     "contract_distribution": {
-      "as_of_utc": "2026-12-05T14:20:29.307994Z",
+      "as_of_utc": "2026-12-05T14:30:29.231653Z",
       "legs": {
         "mnqcont": {
           "controller": null,
@@ -169,7 +169,7 @@
       "unrealized_pnl_usd": null
     },
     "ops_health": {
-      "generated_at": "2026-12-05T14:20:01.870665+00:00",
+      "generated_at": "2026-12-05T14:30:02.112551+00:00",
       "legs": {
         "gateway": {
           "auth": {
@@ -177,7 +177,7 @@
             "expires": null,
             "state": "VALID"
           },
-          "bar_age_sec": 0.9,
+          "bar_age_sec": 0.5,
           "heartbeat_age_sec": null,
           "last_alert": null,
           "managed": true,
@@ -193,8 +193,8 @@
             "expires": "2026-12-31",
             "state": "EXPIRED"
           },
-          "bar_age_sec": 58801.8,
-          "heartbeat_age_sec": 33603.1,
+          "bar_age_sec": 59402.1,
+          "heartbeat_age_sec": 34203.4,
           "last_alert": "2026-12-03T16:06:04.083156+00:00 ENTRY FAILED 2026-12-03: not_filled:OrderStatus.REJECTED",
           "managed": true,
           "position_state": "FLAT",
@@ -213,8 +213,8 @@
             "expires": "2026-12-31",
             "state": "EXPIRED"
           },
-          "bar_age_sec": 58801.8,
-          "heartbeat_age_sec": 33605.8,
+          "bar_age_sec": 59402.1,
+          "heartbeat_age_sec": 34206.0,
           "last_alert": "2026-12-04T14:33:02.381971+00:00 ENTRY FAILED 2026-12-04: not_filled:OrderStatus.REJECTED",
           "managed": true,
           "position_state": "FLAT",
@@ -560,7 +560,7 @@
       }
     }
   },
-  "data_as_of_utc": "2026-12-05T14:05:29.658388Z",
+  "data_as_of_utc": "2026-12-05T14:15:29.564405Z",
   "equity_curve": [
     {
       "cum_pnl_usd": -1968.6,
@@ -644,7 +644,7 @@
     "submit_to_fill_ms_median": null,
     "submit_to_fill_ms_p95": null
   },
-  "generated_at_utc": "2026-12-05T14:20:29.658388Z",
+  "generated_at_utc": "2026-12-05T14:30:29.564405Z",
   "guardian_transitions": [],
   "latency_health": {
     "bars_sampled": 0,
