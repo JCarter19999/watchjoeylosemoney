@@ -1,7 +1,7 @@
 {
   "dashboard_extras": {
     "contract_distribution": {
-      "as_of_utc": "2026-12-05T05:00:29.606084Z",
+      "as_of_utc": "2026-12-05T05:10:29.376723Z",
       "legs": {
         "mnqcont": {
           "controller": null,
@@ -169,7 +169,7 @@
       "unrealized_pnl_usd": null
     },
     "ops_health": {
-      "generated_at": "2026-12-05T05:00:02.682356+00:00",
+      "generated_at": "2026-12-05T05:10:02.078420+00:00",
       "legs": {
         "gateway": {
           "auth": {
@@ -177,7 +177,7 @@
             "expires": null,
             "state": "VALID"
           },
-          "bar_age_sec": 2.1,
+          "bar_age_sec": 2.0,
           "heartbeat_age_sec": null,
           "last_alert": null,
           "managed": true,
@@ -193,14 +193,15 @@
             "expires": "2026-12-31",
             "state": "EXPIRED"
           },
-          "bar_age_sec": 25202.6,
-          "heartbeat_age_sec": 4.0,
+          "bar_age_sec": 25802.0,
+          "heartbeat_age_sec": 603.3,
           "last_alert": "2026-12-03T16:06:04.083156+00:00 ENTRY FAILED 2026-12-03: not_filled:OrderStatus.REJECTED",
           "managed": true,
           "position_state": "FLAT",
           "process": "DEAD",
           "reasons": [
             "AUTH_EXPIRED",
+            "HEARTBEAT_STALE",
             "PROCESS_DEAD"
           ],
           "state": "HALTED",
@@ -212,14 +213,15 @@
             "expires": "2026-12-31",
             "state": "EXPIRED"
           },
-          "bar_age_sec": 25202.6,
-          "heartbeat_age_sec": 6.6,
+          "bar_age_sec": 25802.0,
+          "heartbeat_age_sec": 606.0,
           "last_alert": "2026-12-04T14:33:02.381971+00:00 ENTRY FAILED 2026-12-04: not_filled:OrderStatus.REJECTED",
           "managed": true,
           "position_state": "FLAT",
           "process": "DEAD",
           "reasons": [
             "AUTH_EXPIRED",
+            "HEARTBEAT_STALE",
             "PROCESS_DEAD"
           ],
           "state": "HALTED",
@@ -558,7 +560,7 @@
       }
     }
   },
-  "data_as_of_utc": "2026-12-05T04:45:29.946345Z",
+  "data_as_of_utc": "2026-12-05T04:55:29.757841Z",
   "equity_curve": [
     {
       "cum_pnl_usd": -1968.6,
@@ -642,7 +644,7 @@
     "submit_to_fill_ms_median": null,
     "submit_to_fill_ms_p95": null
   },
-  "generated_at_utc": "2026-12-05T05:00:29.946345Z",
+  "generated_at_utc": "2026-12-05T05:10:29.757841Z",
   "guardian_transitions": [],
   "latency_health": {
     "bars_sampled": 0,
@@ -929,12 +931,12 @@
   },
   "status": {
     "data_delayed": true,
-    "execution_enabled": true,
-    "guardian_state": "ARMED",
-    "in_position": false,
+    "execution_enabled": false,
+    "guardian_state": "NA",
+    "in_position": null,
     "market_data_state": "STALE",
-    "message": "T1 skipped today: not_filled:OrderStatus.REJECTED. (1 alert(s) logged)",
-    "service_state": "ARMED",
+    "message": "No update from the T1 process recently -- market-closed hours or a stopped process.",
+    "service_state": "OFFLINE",
     "unrealized_pnl_usd": null
   },
   "warmup_replay": {
