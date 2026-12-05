@@ -1,7 +1,7 @@
 {
   "dashboard_extras": {
     "contract_distribution": {
-      "as_of_utc": "2026-12-05T02:30:29.437193Z",
+      "as_of_utc": "2026-12-05T02:40:28.970153Z",
       "legs": {
         "mnqcont": {
           "controller": null,
@@ -169,7 +169,7 @@
       "unrealized_pnl_usd": null
     },
     "ops_health": {
-      "generated_at": "2026-12-05T02:30:02.322433+00:00",
+      "generated_at": "2026-12-05T02:40:01.618593+00:00",
       "legs": {
         "gateway": {
           "auth": {
@@ -177,7 +177,7 @@
             "expires": null,
             "state": "VALID"
           },
-          "bar_age_sec": 1.4,
+          "bar_age_sec": 0.5,
           "heartbeat_age_sec": null,
           "last_alert": null,
           "managed": true,
@@ -193,8 +193,8 @@
             "expires": "2026-12-31",
             "state": "VALID"
           },
-          "bar_age_sec": 16202.3,
-          "heartbeat_age_sec": 3.9,
+          "bar_age_sec": 16801.6,
+          "heartbeat_age_sec": 2.8,
           "last_alert": "2026-12-03T16:06:04.083156+00:00 ENTRY FAILED 2026-12-03: not_filled:OrderStatus.REJECTED",
           "managed": true,
           "position_state": "FLAT",
@@ -209,8 +209,8 @@
             "expires": "2026-12-31",
             "state": "VALID"
           },
-          "bar_age_sec": 16202.3,
-          "heartbeat_age_sec": 0.0,
+          "bar_age_sec": 16801.6,
+          "heartbeat_age_sec": 3.1,
           "last_alert": "2026-12-04T14:33:02.381971+00:00 ENTRY FAILED 2026-12-04: not_filled:OrderStatus.REJECTED",
           "managed": true,
           "position_state": "FLAT",
@@ -552,7 +552,7 @@
       }
     }
   },
-  "data_as_of_utc": "2026-12-05T02:15:29.788740Z",
+  "data_as_of_utc": "2026-12-05T02:25:29.316329Z",
   "equity_curve": [
     {
       "cum_pnl_usd": -1968.6,
@@ -636,7 +636,7 @@
     "submit_to_fill_ms_median": null,
     "submit_to_fill_ms_p95": null
   },
-  "generated_at_utc": "2026-12-05T02:30:29.788740Z",
+  "generated_at_utc": "2026-12-05T02:40:29.316329Z",
   "guardian_transitions": [],
   "latency_health": {
     "bars_sampled": 0,
