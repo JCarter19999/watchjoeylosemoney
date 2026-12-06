@@ -1,7 +1,7 @@
 {
   "dashboard_extras": {
     "contract_distribution": {
-      "as_of_utc": "2026-12-06T05:10:29.560079Z",
+      "as_of_utc": "2026-12-06T05:20:29.326416Z",
       "legs": {
         "mnqcont": {
           "controller": null,
@@ -169,7 +169,7 @@
       "unrealized_pnl_usd": null
     },
     "ops_health": {
-      "generated_at": "2026-12-06T05:10:02.319728+00:00",
+      "generated_at": "2026-12-06T05:20:02.145920+00:00",
       "legs": {
         "gateway": {
           "auth": {
@@ -177,7 +177,7 @@
             "expires": null,
             "state": "VALID"
           },
-          "bar_age_sec": 2.3,
+          "bar_age_sec": 2.0,
           "heartbeat_age_sec": null,
           "last_alert": null,
           "managed": true,
@@ -193,8 +193,8 @@
             "expires": "2026-12-31",
             "state": "EXPIRED"
           },
-          "bar_age_sec": 112202.3,
-          "heartbeat_age_sec": 87003.6,
+          "bar_age_sec": 112802.1,
+          "heartbeat_age_sec": 87603.4,
           "last_alert": "2026-12-03T16:06:04.083156+00:00 ENTRY FAILED 2026-12-03: not_filled:OrderStatus.REJECTED",
           "managed": true,
           "position_state": "FLAT",
@@ -213,8 +213,8 @@
             "expires": "2026-12-31",
             "state": "EXPIRED"
           },
-          "bar_age_sec": 112202.3,
-          "heartbeat_age_sec": 87006.2,
+          "bar_age_sec": 112802.1,
+          "heartbeat_age_sec": 87606.1,
           "last_alert": "2026-12-04T14:33:02.381971+00:00 ENTRY FAILED 2026-12-04: not_filled:OrderStatus.REJECTED",
           "managed": true,
           "position_state": "FLAT",
@@ -560,7 +560,7 @@
       }
     }
   },
-  "data_as_of_utc": "2026-12-06T04:55:29.904598Z",
+  "data_as_of_utc": "2026-12-06T05:05:29.691346Z",
   "equity_curve": [
     {
       "cum_pnl_usd": -1968.6,
@@ -644,7 +644,7 @@
     "submit_to_fill_ms_median": null,
     "submit_to_fill_ms_p95": null
   },
-  "generated_at_utc": "2026-12-06T05:10:29.904598Z",
+  "generated_at_utc": "2026-12-06T05:20:29.691346Z",
   "guardian_transitions": [],
   "latency_health": {
     "bars_sampled": 0,
