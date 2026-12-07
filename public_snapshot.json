@@ -1,7 +1,7 @@
 {
   "dashboard_extras": {
     "contract_distribution": {
-      "as_of_utc": "2026-12-07T11:40:28.785355Z",
+      "as_of_utc": "2026-12-07T11:50:29.780420Z",
       "legs": {
         "mnqcont": {
           "controller": null,
@@ -169,7 +169,7 @@
       "unrealized_pnl_usd": null
     },
     "ops_health": {
-      "generated_at": "2026-12-07T11:40:01.484450+00:00",
+      "generated_at": "2026-12-07T11:50:02.397936+00:00",
       "legs": {
         "gateway": {
           "auth": {
@@ -193,8 +193,8 @@
             "expires": "2026-12-31",
             "state": "VALID"
           },
-          "bar_age_sec": 1.4,
-          "heartbeat_age_sec": 3.4,
+          "bar_age_sec": 2.3,
+          "heartbeat_age_sec": 3.9,
           "last_alert": "2026-12-03T16:06:04.083156+00:00 ENTRY FAILED 2026-12-03: not_filled:OrderStatus.REJECTED",
           "managed": true,
           "position_state": "FLAT",
@@ -209,8 +209,8 @@
             "expires": "2026-12-31",
             "state": "VALID"
           },
-          "bar_age_sec": 1.4,
-          "heartbeat_age_sec": 2.7,
+          "bar_age_sec": 2.3,
+          "heartbeat_age_sec": 2.8,
           "last_alert": "2026-12-04T14:33:02.381971+00:00 ENTRY FAILED 2026-12-04: not_filled:OrderStatus.REJECTED",
           "managed": true,
           "position_state": "FLAT",
@@ -543,7 +543,7 @@
       },
       "mnq": {
         "avg_fill_price": null,
-        "current_price": 26863.25,
+        "current_price": 26862.75,
         "held_contract": null,
         "held_qty": 0,
         "instrument": "[contract]",
@@ -552,7 +552,7 @@
       }
     }
   },
-  "data_as_of_utc": "2026-12-07T11:25:29.160054Z",
+  "data_as_of_utc": "2026-12-07T11:35:30.127934Z",
   "equity_curve": [
     {
       "cum_pnl_usd": -1968.6,
@@ -636,7 +636,7 @@
     "submit_to_fill_ms_median": null,
     "submit_to_fill_ms_p95": null
   },
-  "generated_at_utc": "2026-12-07T11:40:29.160054Z",
+  "generated_at_utc": "2026-12-07T11:50:30.127934Z",
   "guardian_transitions": [],
   "latency_health": {
     "bars_sampled": 0,
