@@ -1,7 +1,7 @@
 {
   "dashboard_extras": {
     "contract_distribution": {
-      "as_of_utc": "2026-12-07T05:20:29.352133Z",
+      "as_of_utc": "2026-12-07T05:30:32.403686Z",
       "legs": {
         "mnqcont": {
           "controller": null,
@@ -169,7 +169,7 @@
       "unrealized_pnl_usd": null
     },
     "ops_health": {
-      "generated_at": "2026-12-07T05:20:02.211649+00:00",
+      "generated_at": "2026-12-07T05:30:03.033703+00:00",
       "legs": {
         "gateway": {
           "auth": {
@@ -177,7 +177,7 @@
             "expires": null,
             "state": "VALID"
           },
-          "bar_age_sec": 1.6,
+          "bar_age_sec": 1.1,
           "heartbeat_age_sec": null,
           "last_alert": null,
           "managed": true,
@@ -193,8 +193,8 @@
             "expires": "2026-12-31",
             "state": "VALID"
           },
-          "bar_age_sec": 2.2,
-          "heartbeat_age_sec": 2.4,
+          "bar_age_sec": 3.0,
+          "heartbeat_age_sec": 2.9,
           "last_alert": "2026-12-03T16:06:04.083156+00:00 ENTRY FAILED 2026-12-03: not_filled:OrderStatus.REJECTED",
           "managed": true,
           "position_state": "FLAT",
@@ -209,7 +209,7 @@
             "expires": "2026-12-31",
             "state": "VALID"
           },
-          "bar_age_sec": 2.2,
+          "bar_age_sec": 3.0,
           "heartbeat_age_sec": 0.1,
           "last_alert": "2026-12-04T14:33:02.381971+00:00 ENTRY FAILED 2026-12-04: not_filled:OrderStatus.REJECTED",
           "managed": true,
@@ -543,7 +543,7 @@
       },
       "mnq": {
         "avg_fill_price": null,
-        "current_price": 26771.75,
+        "current_price": 26742.75,
         "held_contract": null,
         "held_qty": 0,
         "instrument": "[contract]",
@@ -552,7 +552,7 @@
       }
     }
   },
-  "data_as_of_utc": "2026-12-07T05:05:29.686387Z",
+  "data_as_of_utc": "2026-12-07T05:15:33.195898Z",
   "equity_curve": [
     {
       "cum_pnl_usd": -1968.6,
@@ -636,7 +636,7 @@
     "submit_to_fill_ms_median": null,
     "submit_to_fill_ms_p95": null
   },
-  "generated_at_utc": "2026-12-07T05:20:29.686387Z",
+  "generated_at_utc": "2026-12-07T05:30:33.195898Z",
   "guardian_transitions": [],
   "latency_health": {
     "bars_sampled": 0,
