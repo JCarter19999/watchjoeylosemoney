@@ -1,7 +1,7 @@
 {
   "dashboard_extras": {
     "contract_distribution": {
-      "as_of_utc": "2026-12-07T07:00:30.012251Z",
+      "as_of_utc": "2026-12-07T07:10:29.456515Z",
       "legs": {
         "mnqcont": {
           "controller": null,
@@ -169,7 +169,7 @@
       "unrealized_pnl_usd": null
     },
     "ops_health": {
-      "generated_at": "2026-12-07T07:00:02.503877+00:00",
+      "generated_at": "2026-12-07T07:10:02.208330+00:00",
       "legs": {
         "gateway": {
           "auth": {
@@ -177,7 +177,7 @@
             "expires": null,
             "state": "VALID"
           },
-          "bar_age_sec": 0.8,
+          "bar_age_sec": 2.1,
           "heartbeat_age_sec": null,
           "last_alert": null,
           "managed": true,
@@ -193,8 +193,8 @@
             "expires": "2026-12-31",
             "state": "VALID"
           },
-          "bar_age_sec": 2.5,
-          "heartbeat_age_sec": 4.2,
+          "bar_age_sec": 2.1,
+          "heartbeat_age_sec": 3.6,
           "last_alert": "2026-12-03T16:06:04.083156+00:00 ENTRY FAILED 2026-12-03: not_filled:OrderStatus.REJECTED",
           "managed": true,
           "position_state": "FLAT",
@@ -209,8 +209,8 @@
             "expires": "2026-12-31",
             "state": "VALID"
           },
-          "bar_age_sec": 2.4,
-          "heartbeat_age_sec": 2.1,
+          "bar_age_sec": 2.1,
+          "heartbeat_age_sec": 0.9,
           "last_alert": "2026-12-04T14:33:02.381971+00:00 ENTRY FAILED 2026-12-04: not_filled:OrderStatus.REJECTED",
           "managed": true,
           "position_state": "FLAT",
@@ -543,7 +543,7 @@
       },
       "mnq": {
         "avg_fill_price": null,
-        "current_price": 26775.0,
+        "current_price": 26812.5,
         "held_contract": null,
         "held_qty": 0,
         "instrument": "[contract]",
@@ -552,7 +552,7 @@
       }
     }
   },
-  "data_as_of_utc": "2026-12-07T06:45:30.440153Z",
+  "data_as_of_utc": "2026-12-07T06:55:29.793052Z",
   "equity_curve": [
     {
       "cum_pnl_usd": -1968.6,
@@ -636,7 +636,7 @@
     "submit_to_fill_ms_median": null,
     "submit_to_fill_ms_p95": null
   },
-  "generated_at_utc": "2026-12-07T07:00:30.440153Z",
+  "generated_at_utc": "2026-12-07T07:10:29.793052Z",
   "guardian_transitions": [],
   "latency_health": {
     "bars_sampled": 0,
