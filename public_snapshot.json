@@ -1,7 +1,7 @@
 {
   "dashboard_extras": {
     "contract_distribution": {
-      "as_of_utc": "2026-12-08T15:20:37.172022Z",
+      "as_of_utc": "2026-12-08T15:30:29.867496Z",
       "legs": {
         "6j": {
           "controller": null,
@@ -299,7 +299,7 @@
         }
       ],
       "delay_minutes": 15,
-      "updated_at_utc": "2026-12-08T15:20:37Z"
+      "updated_at_utc": "2026-12-08T15:30:30Z"
     },
     "mes2r_leg": {
       "backfilled_trades": 0,
@@ -416,7 +416,7 @@
       "total_pnl_usd": 1824.42
     },
     "ops_health": {
-      "generated_at": "2026-12-08T15:20:02.204674+00:00",
+      "generated_at": "2026-12-08T15:30:02.383891+00:00",
       "legs": {
         "gateway": {
           "auth": {
@@ -424,14 +424,16 @@
             "expires": null,
             "state": "VALID"
           },
-          "bar_age_sec": 0.9,
+          "bar_age_sec": 0.4,
           "heartbeat_age_sec": null,
           "last_alert": null,
           "managed": true,
           "position_state": "UNKNOWN",
-          "process": "RUNNING",
-          "reasons": [],
-          "state": "HEALTHY",
+          "process": "DEAD",
+          "reasons": [
+            "PROCESS_DEAD"
+          ],
+          "state": "HALTED",
           "stream_health": "READY"
         },
         "mnqcont_live": {
@@ -440,8 +442,8 @@
             "expires": "2026-12-31",
             "state": "VALID"
           },
-          "bar_age_sec": 33062.1,
-          "heartbeat_age_sec": 33035.0,
+          "bar_age_sec": 33662.3,
+          "heartbeat_age_sec": 33635.2,
           "last_alert": "2026-12-03T16:06:04.083156+00:00 ENTRY FAILED 2026-12-03: not_filled:OrderStatus.REJECTED",
           "managed": true,
           "position_state": "FLAT",
@@ -460,8 +462,8 @@
             "expires": "2026-12-31",
             "state": "VALID"
           },
-          "bar_age_sec": 33062.2,
-          "heartbeat_age_sec": 33035.4,
+          "bar_age_sec": 33662.3,
+          "heartbeat_age_sec": 33635.6,
           "last_alert": "2026-12-07T14:38:02.879455+00:00 ENTRY FAILED 2026-12-07: not_filled:OrderStatus.REJECTED",
           "managed": true,
           "position_state": "FLAT",
@@ -865,7 +867,7 @@
       }
     }
   },
-  "data_as_of_utc": "2026-12-08T15:20:38.183169Z",
+  "data_as_of_utc": "2026-12-08T15:30:30.429103Z",
   "equity_curve": [
     {
       "cum_pnl_usd": -1968.6,
@@ -955,7 +957,7 @@
     "submit_to_fill_ms_median": null,
     "submit_to_fill_ms_p95": null
   },
-  "generated_at_utc": "2026-12-08T15:20:38.183169Z",
+  "generated_at_utc": "2026-12-08T15:30:30.429103Z",
   "guardian_transitions": [],
   "latency_health": {
     "bars_sampled": 0,
