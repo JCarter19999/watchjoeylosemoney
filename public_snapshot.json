@@ -1,7 +1,7 @@
 {
   "dashboard_extras": {
     "contract_distribution": {
-      "as_of_utc": "2026-12-08T13:10:29.996650Z",
+      "as_of_utc": "2026-12-08T13:20:29.230120Z",
       "legs": {
         "6j": {
           "controller": null,
@@ -384,7 +384,7 @@
       "total_pnl_usd": 1824.42
     },
     "ops_health": {
-      "generated_at": "2026-12-08T13:10:02.523584+00:00",
+      "generated_at": "2026-12-08T13:20:01.843037+00:00",
       "legs": {
         "gateway": {
           "auth": {
@@ -392,7 +392,7 @@
             "expires": null,
             "state": "VALID"
           },
-          "bar_age_sec": 1.4,
+          "bar_age_sec": 2.4,
           "heartbeat_age_sec": null,
           "last_alert": null,
           "managed": true,
@@ -408,8 +408,8 @@
             "expires": "2026-12-31",
             "state": "VALID"
           },
-          "bar_age_sec": 25262.5,
-          "heartbeat_age_sec": 25235.4,
+          "bar_age_sec": 25861.8,
+          "heartbeat_age_sec": 25834.7,
           "last_alert": "2026-12-03T16:06:04.083156+00:00 ENTRY FAILED 2026-12-03: not_filled:OrderStatus.REJECTED",
           "managed": true,
           "position_state": "FLAT",
@@ -428,8 +428,8 @@
             "expires": "2026-12-31",
             "state": "VALID"
           },
-          "bar_age_sec": 25262.5,
-          "heartbeat_age_sec": 25235.7,
+          "bar_age_sec": 25861.8,
+          "heartbeat_age_sec": 25835.1,
           "last_alert": "2026-12-07T14:38:02.879455+00:00 ENTRY FAILED 2026-12-07: not_filled:OrderStatus.REJECTED",
           "managed": true,
           "position_state": "FLAT",
@@ -833,7 +833,7 @@
       }
     }
   },
-  "data_as_of_utc": "2026-12-08T13:10:30.404298Z",
+  "data_as_of_utc": "2026-12-08T13:20:29.600315Z",
   "equity_curve": [
     {
       "cum_pnl_usd": -1968.6,
@@ -923,7 +923,7 @@
     "submit_to_fill_ms_median": null,
     "submit_to_fill_ms_p95": null
   },
-  "generated_at_utc": "2026-12-08T13:10:30.404298Z",
+  "generated_at_utc": "2026-12-08T13:20:29.600315Z",
   "guardian_transitions": [],
   "latency_health": {
     "bars_sampled": 0,
