@@ -1,7 +1,7 @@
 {
   "dashboard_extras": {
     "contract_distribution": {
-      "as_of_utc": "2026-12-08T23:10:33.498834Z",
+      "as_of_utc": "2026-12-08T23:20:33.038889Z",
       "legs": {
         "6j": {
           "controller": null,
@@ -325,7 +325,7 @@
         }
       ],
       "delay_minutes": 15,
-      "updated_at_utc": "2026-12-08T23:10:33Z"
+      "updated_at_utc": "2026-12-08T23:20:33Z"
     },
     "mes2r_leg": {
       "backfilled_trades": 0,
@@ -442,7 +442,7 @@
       "total_pnl_usd": 1824.42
     },
     "ops_health": {
-      "generated_at": "2026-12-08T23:10:02.984865+00:00",
+      "generated_at": "2026-12-08T23:20:02.435557+00:00",
       "legs": {
         "gateway": {
           "auth": {
@@ -468,15 +468,16 @@
             "expires": "2026-12-31",
             "state": "VALID"
           },
-          "bar_age_sec": 61262.9,
-          "heartbeat_age_sec": 61235.8,
+          "bar_age_sec": 61862.4,
+          "heartbeat_age_sec": 61835.3,
           "last_alert": "2026-12-03T16:06:04.083156+00:00 ENTRY FAILED 2026-12-03: not_filled:OrderStatus.REJECTED",
           "managed": true,
           "position_state": "FLAT",
           "process": "DEAD",
           "reasons": [
             "HEARTBEAT_STALE",
-            "PROCESS_DEAD"
+            "PROCESS_DEAD",
+            "RAW_BAR_STALE"
           ],
           "state": "HALTED",
           "stream_health": "HEALTHY"
@@ -487,15 +488,16 @@
             "expires": "2026-12-31",
             "state": "VALID"
           },
-          "bar_age_sec": 61262.9,
-          "heartbeat_age_sec": 61236.2,
+          "bar_age_sec": 61862.4,
+          "heartbeat_age_sec": 61835.6,
           "last_alert": "2026-12-07T14:38:02.879455+00:00 ENTRY FAILED 2026-12-07: not_filled:OrderStatus.REJECTED",
           "managed": true,
           "position_state": "FLAT",
           "process": "DEAD",
           "reasons": [
             "HEARTBEAT_STALE",
-            "PROCESS_DEAD"
+            "PROCESS_DEAD",
+            "RAW_BAR_STALE"
           ],
           "state": "HALTED",
           "stream_health": "HEALTHY"
@@ -891,7 +893,7 @@
       }
     }
   },
-  "data_as_of_utc": "2026-12-08T23:10:34.408273Z",
+  "data_as_of_utc": "2026-12-08T23:20:33.969444Z",
   "equity_curve": [
     {
       "cum_pnl_usd": -1968.6,
@@ -981,7 +983,7 @@
     "submit_to_fill_ms_median": null,
     "submit_to_fill_ms_p95": null
   },
-  "generated_at_utc": "2026-12-08T23:10:34.408273Z",
+  "generated_at_utc": "2026-12-08T23:20:33.969444Z",
   "guardian_transitions": [],
   "latency_health": {
     "bars_sampled": 0,
