@@ -189,12 +189,24 @@ def render_unrealized(snapshot: dict[str, Any]) -> None:
     2026-11-09: MES2R (demo) stopped -- user: "stop all demo trades so i dont get confused" --
     tile dropped, same treatment. T1+MNQCont are both live (real capital) now; labels below say
     "T1"/"MNQ Continuation" only, not an instrument/contract code, per the 2026-11-10 "hide the
-    ticker" decision above."""
+    ticker" decision above.
+
+    2026-11-17: Fade RTH/ETH added (demo-only, exported via its own --mode DEMO invocation in
+    publish.sh, merged in -- see that script's own comment) -- tiles labeled "Fade (demo)" so a
+    viewer never confuses this unrealized number with the real-money T1/T1 Cont ones above it,
+    even though it renders in the exact same row. Direction/entry stay visible here (unlike
+    LIVE's hidden-direction convention above) since nothing about a demo leg needs that
+    protection -- see _build_generic_leg_extras's own overlay_entry_fill/overlay_direction gating
+    on mode=="LIVE", which never applies to these two."""
     rows = []
     mnq_u = snapshot["status"].get("unrealized_pnl_usd")
     if mnq_u is not None:
         rows.append(("T1", mnq_u))
     for key, label in (("mnqcont", "T1 Cont"),):
+        g_leg = (snapshot.get("dashboard_extras") or {}).get(f"{key}_leg")
+        if g_leg and g_leg.get("unrealized_pnl_usd") is not None:
+            rows.append((label, g_leg["unrealized_pnl_usd"]))
+    for key, label in (("fade_rth", "Fade RTH (demo)"), ("fade_eth", "Fade ETH (demo)")):
         g_leg = (snapshot.get("dashboard_extras") or {}).get(f"{key}_leg")
         if g_leg and g_leg.get("unrealized_pnl_usd") is not None:
             rows.append((label, g_leg["unrealized_pnl_usd"]))
@@ -702,6 +714,32 @@ def render_outage_retro(snapshot: dict[str, Any]) -> None:
 
 
 @st.fragment(run_every="30s")
+def render_lucid(snapshot: dict[str, Any]) -> None:
+    """2026-12-08: Lucid prop-firm accounts (lucid_extras.py). Closed trades only, delayed; P&L is an estimate
+    (fills less ~$2/contract round trip), not the broker statement."""
+    lucid = (snapshot.get("dashboard_extras") or {}).get("lucid")
+    if not lucid:
+        return
+    st.subheader("Prop firm accounts (Lucid Flex)")
+    for a in lucid["accounts"]:
+        c = st.columns(5)
+        c[0].metric(a["account"], money(a["pnl_usd"]), help=f"{a['trades']} closed trades")
+        c[1].metric("To profit target", money(max(a["to_target_usd"], 0)), help=f"target {money(a['target_usd'])}")
+        c[2].metric("Cushion above drawdown floor", money(a["cushion_usd"]), help=f"end-of-day trailing max loss {money(a['mll_usd'])}")
+        c[3].metric("Closed trades", a["trades"])
+        c[4].metric("Strategies running", f"{a['legs_running']}/{a['legs_total']}")
+    trades = [t for a in lucid["accounts"] for t in a["latest_trades"]]
+    if trades:
+        df = pd.DataFrame(sorted(trades, key=lambda t: t["closed_at_utc"], reverse=True))
+        df["closed"] = df["closed_at_utc"].map(format_pst)
+        st.dataframe(df[["closed", "account", "leg", "pnl_usd"]].rename(columns={"pnl_usd": "P&L ($)"}),
+                     hide_index=True, use_container_width=True)
+    else:
+        st.caption("No closed prop-firm trades yet.")
+    st.caption(f"Trading since 2026-12-08. Closed trades only, published {lucid['delay_minutes']}+ min after the exit. "
+               "P&L is estimated from fills less ~$2 per contract round trip, not the broker statement.")
+
+
 def live_dashboard() -> None:
     try:
         snapshot = load_and_validate_snapshot()
@@ -716,6 +754,7 @@ def live_dashboard() -> None:
     status_badge(snapshot)
     render_portfolio_a_plus_equity_ladder(snapshot)
     st.caption(f"Last updated: {format_pst(snapshot['generated_at_utc'])}")
+    render_lucid(snapshot)
 
     render_candlesticks(snapshot)
     render_metrics(snapshot)
