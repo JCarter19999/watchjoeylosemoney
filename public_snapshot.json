@@ -1,7 +1,7 @@
 {
   "dashboard_extras": {
     "contract_distribution": {
-      "as_of_utc": "2026-12-09T23:40:29.518048Z",
+      "as_of_utc": "2026-12-09T23:50:29.672146Z",
       "legs": {
         "6j": {
           "controller": null,
@@ -351,7 +351,7 @@
         }
       ],
       "delay_minutes": 15,
-      "updated_at_utc": "2026-12-09T23:40:29Z"
+      "updated_at_utc": "2026-12-09T23:50:29Z"
     },
     "mes2r_leg": {
       "backfilled_trades": 0,
@@ -468,7 +468,7 @@
       "total_pnl_usd": 1824.42
     },
     "ops_health": {
-      "generated_at": "2026-12-09T23:40:02.107258+00:00",
+      "generated_at": "2026-12-09T23:50:02.439075+00:00",
       "legs": {
         "copier": {
           "auth": {
@@ -477,7 +477,7 @@
             "state": "VALID"
           },
           "bar_age_sec": null,
-          "heartbeat_age_sec": 9.0,
+          "heartbeat_age_sec": 7.5,
           "last_alert": null,
           "managed": true,
           "position_state": "UNKNOWN",
@@ -492,7 +492,7 @@
             "expires": "2027-06-30",
             "state": "VALID"
           },
-          "bar_age_sec": 1.9,
+          "bar_age_sec": 2.2,
           "heartbeat_age_sec": 1.0,
           "last_alert": "2026-12-09T05:08:04Z watchdog[fade] resizing pid 3615515: qty 4 -> 2 (P2 sizing update)",
           "managed": true,
@@ -508,8 +508,8 @@
             "expires": "2027-06-30",
             "state": "VALID"
           },
-          "bar_age_sec": 1.8,
-          "heartbeat_age_sec": 1.9,
+          "bar_age_sec": 2.2,
+          "heartbeat_age_sec": 2.0,
           "last_alert": "2026-12-08T20:54:01.022637+00:00 ANOMALOUS DEADLINE_EXIT_SLIPPAGE_CHECK 2026-12-08: filled 26737.75 vs market reference 26732.5 (-21 ticks, $-21.00)",
           "managed": true,
           "position_state": "FLAT",
@@ -525,7 +525,7 @@
             "state": "VALID"
           },
           "bar_age_sec": null,
-          "heartbeat_age_sec": 1.9,
+          "heartbeat_age_sec": 2.3,
           "last_alert": null,
           "managed": true,
           "position_state": "UNKNOWN",
@@ -540,8 +540,8 @@
             "expires": "2027-06-30",
             "state": "VALID"
           },
-          "bar_age_sec": 1.9,
-          "heartbeat_age_sec": 0.7,
+          "bar_age_sec": 2.2,
+          "heartbeat_age_sec": 0.6,
           "last_alert": "2026-12-09T05:08:04Z watchdog[[contract]] resizing pid 3615520: qty 4 -> 2 (P2 sizing update)",
           "managed": true,
           "position_state": "FLAT",
@@ -556,7 +556,7 @@
             "expires": "2027-06-30",
             "state": "VALID"
           },
-          "bar_age_sec": 1.9,
+          "bar_age_sec": 2.2,
           "heartbeat_age_sec": 3.5,
           "last_alert": null,
           "managed": true,
@@ -572,8 +572,8 @@
             "expires": "2027-06-30",
             "state": "VALID"
           },
-          "bar_age_sec": 1.8,
-          "heartbeat_age_sec": 0.3,
+          "bar_age_sec": 2.2,
+          "heartbeat_age_sec": 4.4,
           "last_alert": "2026-12-09T05:08:04Z watchdog[t1] resizing pid 3615533: qty 4 -> 2 (P2 sizing update)",
           "managed": true,
           "position_state": "FLAT",
@@ -588,8 +588,8 @@
             "expires": "2027-06-30",
             "state": "VALID"
           },
-          "bar_age_sec": 1.8,
-          "heartbeat_age_sec": 3.7,
+          "bar_age_sec": 2.2,
+          "heartbeat_age_sec": 2.8,
           "last_alert": null,
           "managed": true,
           "position_state": "FLAT",
@@ -604,7 +604,7 @@
             "expires": "2027-06-30",
             "state": "VALID"
           },
-          "bar_age_sec": 1.9,
+          "bar_age_sec": 2.2,
           "heartbeat_age_sec": 3.9,
           "last_alert": "2026-12-09T05:08:04Z watchdog[tom] resizing pid 3615523: qty 4 -> 2 (P2 sizing update)",
           "managed": true,
@@ -620,7 +620,7 @@
             "expires": "2027-06-30",
             "state": "VALID"
           },
-          "bar_age_sec": 1.9,
+          "bar_age_sec": 2.2,
           "heartbeat_age_sec": 3.3,
           "last_alert": null,
           "managed": true,
@@ -1021,7 +1021,7 @@
       }
     }
   },
-  "data_as_of_utc": "2026-12-09T23:40:30.011460Z",
+  "data_as_of_utc": "2026-12-09T23:50:30.107669Z",
   "equity_curve": [
     {
       "cum_pnl_usd": -1968.6,
@@ -1111,7 +1111,7 @@
     "submit_to_fill_ms_median": null,
     "submit_to_fill_ms_p95": null
   },
-  "generated_at_utc": "2026-12-09T23:40:30.011460Z",
+  "generated_at_utc": "2026-12-09T23:50:30.107669Z",
   "guardian_transitions": [],
   "latency_health": {
     "bars_sampled": 0,
