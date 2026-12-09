@@ -717,6 +717,10 @@ def render_outage_retro(snapshot: dict[str, Any]) -> None:
 def render_lucid(snapshot: dict[str, Any]) -> None:
     """2026-12-08: Lucid prop-firm accounts (lucid_extras.py). Closed trades only, delayed; P&L is an estimate
     (fills less ~$2/contract round trip), not the broker statement."""
+    try:                                     # the 30s fragment rerun reuses its page-load args: re-read the snapshot
+        snapshot = load_and_validate_snapshot()
+    except Exception:
+        LOGGER.warning("Lucid panel refresh failed, keeping the page-load snapshot", exc_info=True)
     lucid = (snapshot.get("dashboard_extras") or {}).get("lucid")
     if not lucid:
         return
