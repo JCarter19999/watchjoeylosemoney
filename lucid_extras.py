@@ -41,14 +41,16 @@ def leg_trades(d, leg):
         qty = int(json.loads((d / "live_status.json").read_text()).get("order_qty") or 1)
     except (OSError, ValueError):
         qty = 1
+    qmap = {r["session"]: int(r["qty"]) for f in d.glob("*orders.jsonl") for r in rows(f)
+            if r.get("event") == "entry_submitted" and r.get("qty") and r.get("session")}   # size actually traded that day
     out = []
     for r in rows(d / LEGS[leg][1]):
         if leg == "t1":
             if r.get("mode") != "EXECUTE" or r.get("actual_gross_usd") is None:
                 continue
-            pnl = float(r["actual_gross_usd"]) - 2.0 * int(r.get("qty") or qty)
+            pnl = float(r["actual_gross_usd"]) - 2.0 * int(r.get("qty") or qmap.get(r.get("session"), qty))
         elif r.get("event") in EXITS and "net_usd_research_cost" in r:
-            pnl = float(r["net_usd_research_cost"]) * qty
+            pnl = float(r["net_usd_research_cost"]) * qmap.get(r.get("session"), qty)
         else:
             continue
         ts = datetime.fromisoformat(str(r["exit_fill_ts"]).replace(" ", "T"))
