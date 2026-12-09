@@ -728,6 +728,9 @@ def render_lucid(snapshot: dict[str, Any]) -> None:
         c[2].metric("Cushion above drawdown floor", money(a["cushion_usd"]), help=f"end-of-day trailing max loss {money(a['mll_usd'])}")
         c[3].metric("Closed trades", a["trades"])
         c[4].metric("Strategies running", f"{a['legs_running']}/{a['legs_total']}")
+        if a.get("open_pnl_usd") is not None:
+            st.metric(f"{a['account']}: in a trade, unrealized P/L", money(a["open_pnl_usd"]),
+                      help=f"broker open P&L as of {format_pst(a['open_pnl_as_of_utc'])}; updates every ~10 min")
     trades = [t for a in lucid["accounts"] for t in a["latest_trades"]]
     if trades:
         df = pd.DataFrame(sorted(trades, key=lambda t: t["closed_at_utc"], reverse=True))

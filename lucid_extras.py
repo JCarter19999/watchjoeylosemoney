@@ -12,6 +12,21 @@ LEGS = {"t1": ("T1", "t1_trades.jsonl"), "mnqcont": ("T1 Cont", "mnqcont_trades.
         "tom": ("TOM", "tom_orders.jsonl"), "fade": ("Fade", "mnqcont_trades.jsonl")}
 EXITS = {"exit_filled", "deadline_exit_filled", "flatten_filled", "partial_bracket_fill_resolved", "stop_filled"}
 LOCK = 100.0   # Lucid: trailing MLL stops at starting balance + $100
+# 2026-12-08 owner: show ONE account's unrealized P/L while it is in a trade (the 150K master; copies mirror it).
+# Source: the copier's eval governor polls the broker's open_position_pnl every few s and writes it here (no account id).
+GOV_STATUS = Path.home() / "rithmic-dev" / "data" / "governor_status.json"
+OPEN_ENV, OPEN_MAX_AGE_S = "lucid2", 600
+
+
+def open_pnl(now, path=GOV_STATUS):
+    """(usd, as_of_utc) while in a trade, else None. A stale feed (copier down) publishes nothing rather than an old number."""
+    try:
+        g = json.loads(path.read_text())
+    except (OSError, ValueError):
+        return None
+    if now.timestamp() - float(g["ts"]) > OPEN_MAX_AGE_S or not float(g.get("open_pnl") or 0):
+        return None
+    return round(float(g["open_pnl"]), 2), datetime.fromtimestamp(g["ts"], timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
 def rows(path):
@@ -42,9 +57,9 @@ def leg_trades(d, leg):
     return out
 
 
-def build(root, now):
+def build(root, now, gov_status=GOV_STATUS):
     cutoff = (now - timedelta(minutes=DELAY_MIN)).strftime("%Y-%m-%dT%H:%M:%SZ")
-    accounts = []
+    accounts, op = [], open_pnl(now, gov_status)
     for env, a in ACCOUNTS.items():
         tr = sorted((t for leg in LEGS for t in leg_trades(root / f"runtime_{leg}_{env}", leg) if t["closed_at_utc"] <= cutoff),
                     key=lambda t: t["closed_at_utc"])
@@ -60,7 +75,9 @@ def build(root, now):
                              cushion_usd=round(bal - floor, 2), mll_usd=a["mll"], trades=len(tr),
                              legs_running=sum(s.get("mode") == "EXECUTE" for s in status), legs_total=len(LEGS),
                              daily=[dict(session=s, pnl_usd=round(v, 2)) for s, v in sorted(daily.items())],
-                             latest_trades=[dict(t, account=a["label"]) for t in tr[-25:]]))
+                             latest_trades=[dict(t, account=a["label"]) for t in tr[-25:]],
+                             open_pnl_usd=op[0] if op and env == OPEN_ENV else None,
+                             open_pnl_as_of_utc=op[1] if op and env == OPEN_ENV else None))
     return dict(updated_at_utc=now.strftime("%Y-%m-%dT%H:%M:%SZ"), delay_minutes=DELAY_MIN, accounts=accounts)
 
 
