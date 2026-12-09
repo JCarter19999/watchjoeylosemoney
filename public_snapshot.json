@@ -1,7 +1,7 @@
 {
   "dashboard_extras": {
     "contract_distribution": {
-      "as_of_utc": "2026-12-09T05:01:11.769022Z",
+      "as_of_utc": "2026-12-09T05:10:38.706363Z",
       "legs": {
         "6j": {
           "controller": null,
@@ -276,7 +276,7 @@
           "cushion_usd": 2000.0,
           "daily": [
             {
-              "pnl_usd": 257.0,
+              "pnl_usd": 128.5,
               "session": "2026-12-08"
             }
           ],
@@ -285,16 +285,16 @@
               "account": "50K Flex",
               "closed_at_utc": "2026-12-08T20:54:01Z",
               "leg": "Fade",
-              "pnl_usd": 257.0,
+              "pnl_usd": 128.5,
               "session": "2026-12-08"
             }
           ],
           "legs_running": 4,
           "legs_total": 4,
           "mll_usd": 2000,
-          "pnl_usd": 257.0,
+          "pnl_usd": 128.5,
           "target_usd": 3000,
-          "to_target_usd": 2743.0,
+          "to_target_usd": 2871.5,
           "trades": 1
         },
         {
@@ -302,7 +302,7 @@
           "cushion_usd": 4500.0,
           "daily": [
             {
-              "pnl_usd": 511.0,
+              "pnl_usd": 255.5,
               "session": "2026-12-08"
             }
           ],
@@ -311,21 +311,21 @@
               "account": "150K Flex",
               "closed_at_utc": "2026-12-08T20:54:01Z",
               "leg": "Fade",
-              "pnl_usd": 511.0,
+              "pnl_usd": 255.5,
               "session": "2026-12-08"
             }
           ],
           "legs_running": 4,
           "legs_total": 4,
           "mll_usd": 4500,
-          "pnl_usd": 511.0,
+          "pnl_usd": 255.5,
           "target_usd": 9000,
-          "to_target_usd": 8489.0,
+          "to_target_usd": 8744.5,
           "trades": 1
         }
       ],
       "delay_minutes": 15,
-      "updated_at_utc": "2026-12-09T05:01:12Z"
+      "updated_at_utc": "2026-12-09T05:10:39Z"
     },
     "mes2r_leg": {
       "backfilled_trades": 0,
@@ -442,7 +442,7 @@
       "total_pnl_usd": 1824.42
     },
     "ops_health": {
-      "generated_at": "2026-12-09T05:01:02.367615+00:00",
+      "generated_at": "2026-12-09T05:10:03.093880+00:00",
       "legs": {
         "gateway": {
           "auth": {
@@ -468,8 +468,8 @@
             "expires": "2026-12-31",
             "state": "VALID"
           },
-          "bar_age_sec": 82322.3,
-          "heartbeat_age_sec": 82295.2,
+          "bar_age_sec": 82863.0,
+          "heartbeat_age_sec": 82835.9,
           "last_alert": "2026-12-03T16:06:04.083156+00:00 ENTRY FAILED 2026-12-03: not_filled:OrderStatus.REJECTED",
           "managed": true,
           "position_state": "FLAT",
@@ -488,8 +488,8 @@
             "expires": "2026-12-31",
             "state": "VALID"
           },
-          "bar_age_sec": 82322.3,
-          "heartbeat_age_sec": 82295.6,
+          "bar_age_sec": 82863.0,
+          "heartbeat_age_sec": 82836.3,
           "last_alert": "2026-12-07T14:38:02.879455+00:00 ENTRY FAILED 2026-12-07: not_filled:OrderStatus.REJECTED",
           "managed": true,
           "position_state": "FLAT",
@@ -893,7 +893,7 @@
       }
     }
   },
-  "data_as_of_utc": "2026-12-09T05:01:12.836730Z",
+  "data_as_of_utc": "2026-12-09T05:10:39.758569Z",
   "equity_curve": [
     {
       "cum_pnl_usd": -1968.6,
@@ -983,7 +983,7 @@
     "submit_to_fill_ms_median": null,
     "submit_to_fill_ms_p95": null
   },
-  "generated_at_utc": "2026-12-09T05:01:12.836730Z",
+  "generated_at_utc": "2026-12-09T05:10:39.758569Z",
   "guardian_transitions": [],
   "latency_health": {
     "bars_sampled": 0,
