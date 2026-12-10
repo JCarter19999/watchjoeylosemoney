@@ -1,7 +1,7 @@
 {
   "dashboard_extras": {
     "contract_distribution": {
-      "as_of_utc": "2026-12-10T10:40:29.728629Z",
+      "as_of_utc": "2026-12-10T10:50:29.808754Z",
       "legs": {
         "6j": {
           "controller": null,
@@ -351,7 +351,7 @@
         }
       ],
       "delay_minutes": 15,
-      "updated_at_utc": "2026-12-10T10:40:29Z"
+      "updated_at_utc": "2026-12-10T10:50:30Z"
     },
     "mes2r_leg": {
       "backfilled_trades": 0,
@@ -468,7 +468,7 @@
       "total_pnl_usd": 1824.42
     },
     "ops_health": {
-      "generated_at": "2026-12-10T10:40:02.383412+00:00",
+      "generated_at": "2026-12-10T10:50:02.705694+00:00",
       "legs": {
         "copier": {
           "auth": {
@@ -477,7 +477,7 @@
             "state": "VALID"
           },
           "bar_age_sec": null,
-          "heartbeat_age_sec": 13.0,
+          "heartbeat_age_sec": 4.9,
           "last_alert": null,
           "managed": true,
           "position_state": "UNKNOWN",
@@ -492,7 +492,7 @@
             "expires": "2027-06-30",
             "state": "VALID"
           },
-          "bar_age_sec": 2.1,
+          "bar_age_sec": 2.6,
           "heartbeat_age_sec": 4.1,
           "last_alert": "2026-12-10T07:56:03Z watchdog[fade] killed pid 3925410: no bar received for 602s",
           "managed": true,
@@ -508,7 +508,7 @@
             "expires": "2027-06-30",
             "state": "VALID"
           },
-          "bar_age_sec": 2.3,
+          "bar_age_sec": 2.5,
           "heartbeat_age_sec": 0.8,
           "last_alert": "2026-12-10T07:56:02Z watchdog[fade] killed pid 3925367: no bar received for 602s",
           "managed": true,
@@ -525,7 +525,7 @@
             "state": "VALID"
           },
           "bar_age_sec": null,
-          "heartbeat_age_sec": 2.2,
+          "heartbeat_age_sec": 2.6,
           "last_alert": null,
           "managed": true,
           "position_state": "UNKNOWN",
@@ -540,7 +540,7 @@
             "expires": "2027-06-30",
             "state": "VALID"
           },
-          "bar_age_sec": 2.3,
+          "bar_age_sec": 2.5,
           "heartbeat_age_sec": 2.0,
           "last_alert": "2026-12-10T07:56:03Z watchdog[[contract]] killed pid 3925415: no bar received for 602s",
           "managed": true,
@@ -556,8 +556,8 @@
             "expires": "2027-06-30",
             "state": "VALID"
           },
-          "bar_age_sec": 2.3,
-          "heartbeat_age_sec": 1.6,
+          "bar_age_sec": 2.5,
+          "heartbeat_age_sec": 1.5,
           "last_alert": "2026-12-10T07:56:02Z watchdog[[contract]] killed pid 3925361: no bar received for 602s",
           "managed": true,
           "position_state": "FLAT",
@@ -572,8 +572,8 @@
             "expires": "2027-06-30",
             "state": "VALID"
           },
-          "bar_age_sec": 2.2,
-          "heartbeat_age_sec": 2.7,
+          "bar_age_sec": 2.5,
+          "heartbeat_age_sec": 2.2,
           "last_alert": "2026-12-10T07:56:03Z watchdog[t1] killed pid 3925411: no bar received for 602s",
           "managed": true,
           "position_state": "FLAT",
@@ -588,8 +588,8 @@
             "expires": "2027-06-30",
             "state": "VALID"
           },
-          "bar_age_sec": 2.2,
-          "heartbeat_age_sec": 1.0,
+          "bar_age_sec": 2.5,
+          "heartbeat_age_sec": 0.5,
           "last_alert": "2026-12-10T07:56:02Z watchdog[t1] killed pid 3925365: no bar received for 602s",
           "managed": true,
           "position_state": "FLAT",
@@ -604,8 +604,8 @@
             "expires": "2027-06-30",
             "state": "VALID"
           },
-          "bar_age_sec": 2.3,
-          "heartbeat_age_sec": 2.0,
+          "bar_age_sec": 2.5,
+          "heartbeat_age_sec": 1.9,
           "last_alert": "2026-12-10T07:56:03Z watchdog[tom] killed pid 3925409: no bar received for 602s",
           "managed": true,
           "position_state": "FLAT",
@@ -620,8 +620,8 @@
             "expires": "2027-06-30",
             "state": "VALID"
           },
-          "bar_age_sec": 2.3,
-          "heartbeat_age_sec": 2.0,
+          "bar_age_sec": 2.5,
+          "heartbeat_age_sec": 1.9,
           "last_alert": "2026-12-10T07:56:02Z watchdog[tom] killed pid 3925356: no bar received for 602s",
           "managed": true,
           "position_state": "FLAT",
@@ -1021,7 +1021,7 @@
       }
     }
   },
-  "data_as_of_utc": "2026-12-10T10:40:30.200979Z",
+  "data_as_of_utc": "2026-12-10T10:50:30.263376Z",
   "equity_curve": [
     {
       "cum_pnl_usd": -1968.6,
@@ -1111,7 +1111,7 @@
     "submit_to_fill_ms_median": null,
     "submit_to_fill_ms_p95": null
   },
-  "generated_at_utc": "2026-12-10T10:40:30.200979Z",
+  "generated_at_utc": "2026-12-10T10:50:30.263376Z",
   "guardian_transitions": [],
   "latency_health": {
     "bars_sampled": 0,
