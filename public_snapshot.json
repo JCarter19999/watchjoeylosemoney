@@ -1,7 +1,7 @@
 {
   "dashboard_extras": {
     "contract_distribution": {
-      "as_of_utc": "2026-12-11T21:20:29.587575Z",
+      "as_of_utc": "2026-12-11T21:30:29.210440Z",
       "legs": {
         "6j": {
           "controller": null,
@@ -362,7 +362,7 @@
         }
       ],
       "delay_minutes": 15,
-      "updated_at_utc": "2026-12-11T21:20:29Z"
+      "updated_at_utc": "2026-12-11T21:30:29Z"
     },
     "mes2r_leg": {
       "backfilled_trades": 0,
@@ -479,7 +479,7 @@
       "total_pnl_usd": 1824.42
     },
     "ops_health": {
-      "generated_at": "2026-12-11T21:20:02.411704+00:00",
+      "generated_at": "2026-12-11T21:30:02.070881+00:00",
       "legs": {
         "copier": {
           "auth": {
@@ -488,7 +488,7 @@
             "state": "VALID"
           },
           "bar_age_sec": null,
-          "heartbeat_age_sec": 5.1,
+          "heartbeat_age_sec": 15.5,
           "last_alert": null,
           "managed": true,
           "position_state": "UNKNOWN",
@@ -503,8 +503,8 @@
             "expires": "2027-06-30",
             "state": "VALID"
           },
-          "bar_age_sec": 2.2,
-          "heartbeat_age_sec": 0.8,
+          "bar_age_sec": 2.0,
+          "heartbeat_age_sec": 0.1,
           "last_alert": "2026-12-11T15:42:18.661756+00:00 cancelled stray working orders ['319149395'] (flatten_bracket_legs:flatten_file)",
           "managed": true,
           "position_state": "FLAT",
@@ -519,8 +519,8 @@
             "expires": "2027-06-30",
             "state": "VALID"
           },
-          "bar_age_sec": 2.3,
-          "heartbeat_age_sec": 4.7,
+          "bar_age_sec": 1.9,
+          "heartbeat_age_sec": 4.0,
           "last_alert": "2026-12-11T20:54:00.755050+00:00 deadline-exit 2026-12-11: broker already flat -- NOT sending a closing order",
           "managed": true,
           "position_state": "FLAT",
@@ -536,7 +536,7 @@
             "state": "VALID"
           },
           "bar_age_sec": null,
-          "heartbeat_age_sec": 2.3,
+          "heartbeat_age_sec": 2.0,
           "last_alert": null,
           "managed": true,
           "position_state": "UNKNOWN",
@@ -551,8 +551,8 @@
             "expires": "2027-06-30",
             "state": "VALID"
           },
-          "bar_age_sec": 2.2,
-          "heartbeat_age_sec": 3.0,
+          "bar_age_sec": 2.0,
+          "heartbeat_age_sec": 2.3,
           "last_alert": "2026-12-11T16:24:00.945811+00:00 ENTRY ABANDONED 2026-12-11: cross_account_hedge:runtime_fade_lucid holds -1",
           "managed": true,
           "position_state": "FLAT",
@@ -567,8 +567,8 @@
             "expires": "2027-06-30",
             "state": "VALID"
           },
-          "bar_age_sec": 2.2,
-          "heartbeat_age_sec": 0.8,
+          "bar_age_sec": 2.0,
+          "heartbeat_age_sec": 0.1,
           "last_alert": "2026-12-11T16:24:01.146683+00:00 ENTRY ABANDONED 2026-12-11: shared_root_unsafe:runtime_fade_lucid holds -1 on [contract], desired entry is +1 -- opposite-direction netting would eat part of runtime_fade_lucid's position",
           "managed": true,
           "position_state": "FLAT",
@@ -583,8 +583,8 @@
             "expires": "2027-06-30",
             "state": "VALID"
           },
-          "bar_age_sec": 2.2,
-          "heartbeat_age_sec": 4.0,
+          "bar_age_sec": 2.0,
+          "heartbeat_age_sec": 2.9,
           "last_alert": "2026-12-11T05:42:02Z watchdog[t1] resizing pid 3926756: qty 2 -> 4 (P2 sizing update)",
           "managed": true,
           "position_state": "FLAT",
@@ -599,8 +599,8 @@
             "expires": "2027-06-30",
             "state": "VALID"
           },
-          "bar_age_sec": 2.2,
-          "heartbeat_age_sec": 2.4,
+          "bar_age_sec": 2.0,
+          "heartbeat_age_sec": 0.9,
           "last_alert": "2026-12-10T20:54:58.631057+00:00 close-exit 2026-12-10: broker already flat -- NOT sending a closing order",
           "managed": true,
           "position_state": "FLAT",
@@ -615,8 +615,8 @@
             "expires": "2027-06-30",
             "state": "VALID"
           },
-          "bar_age_sec": 2.2,
-          "heartbeat_age_sec": 0.1,
+          "bar_age_sec": 2.0,
+          "heartbeat_age_sec": 4.5,
           "last_alert": "2026-12-11T05:42:02Z watchdog[tom] resizing pid 3926758: qty 2 -> 4 (P2 sizing update)",
           "managed": true,
           "position_state": "FLAT",
@@ -631,8 +631,8 @@
             "expires": "2027-06-30",
             "state": "VALID"
           },
-          "bar_age_sec": 2.2,
-          "heartbeat_age_sec": 3.0,
+          "bar_age_sec": 2.0,
+          "heartbeat_age_sec": 2.3,
           "last_alert": "2026-12-10T07:56:02Z watchdog[tom] killed pid 3925356: no bar received for 602s",
           "managed": true,
           "position_state": "FLAT",
@@ -1032,7 +1032,7 @@
       }
     }
   },
-  "data_as_of_utc": "2026-12-11T21:20:30.114568Z",
+  "data_as_of_utc": "2026-12-11T21:30:29.712271Z",
   "equity_curve": [
     {
       "cum_pnl_usd": -1968.6,
@@ -1122,7 +1122,7 @@
     "submit_to_fill_ms_median": null,
     "submit_to_fill_ms_p95": null
   },
-  "generated_at_utc": "2026-12-11T21:20:30.114568Z",
+  "generated_at_utc": "2026-12-11T21:30:29.712271Z",
   "guardian_transitions": [],
   "latency_health": {
     "bars_sampled": 0,
