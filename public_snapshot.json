@@ -1,7 +1,7 @@
 {
   "dashboard_extras": {
     "contract_distribution": {
-      "as_of_utc": "2026-12-13T23:30:29.521722Z",
+      "as_of_utc": "2026-12-13T23:40:29.679240Z",
       "legs": {
         "6j": {
           "controller": null,
@@ -362,7 +362,7 @@
         }
       ],
       "delay_minutes": 15,
-      "updated_at_utc": "2026-12-13T23:30:29Z"
+      "updated_at_utc": "2026-12-13T23:40:29Z"
     },
     "mes2r_leg": {
       "backfilled_trades": 0,
@@ -479,7 +479,7 @@
       "total_pnl_usd": 1824.42
     },
     "ops_health": {
-      "generated_at": "2026-12-13T23:30:02.548303+00:00",
+      "generated_at": "2026-12-13T23:40:02.675904+00:00",
       "legs": {
         "copier": {
           "auth": {
@@ -488,7 +488,7 @@
             "state": "VALID"
           },
           "bar_age_sec": null,
-          "heartbeat_age_sec": 12.5,
+          "heartbeat_age_sec": 4.0,
           "last_alert": null,
           "managed": true,
           "position_state": "UNKNOWN",
@@ -503,8 +503,8 @@
             "expires": "2027-06-30",
             "state": "EXPIRED"
           },
-          "bar_age_sec": 176022.3,
-          "heartbeat_age_sec": 153004.7,
+          "bar_age_sec": 176622.4,
+          "heartbeat_age_sec": 153604.8,
           "last_alert": "2026-12-12T05:00:03Z watchdog[fade]: AUTH_EXPIRED -- 2026-12-12 not in runtime_fade_lucid2/FADE_LIVE_AUTHORIZATION.json's valid_dates -- DOWN, extend valid_dates to fix (not a restart-budget exhaustion, a stale authorization window)",
           "managed": false,
           "position_state": "FLAT",
@@ -525,8 +525,8 @@
             "expires": "2027-06-30",
             "state": "EXPIRED"
           },
-          "bar_age_sec": 178202.4,
-          "heartbeat_age_sec": 153007.4,
+          "bar_age_sec": 178802.5,
+          "heartbeat_age_sec": 153607.6,
           "last_alert": "2026-12-12T05:00:03Z watchdog[fade]: AUTH_EXPIRED -- 2026-12-12 not in runtime_fade_lucid/FADE_LIVE_AUTHORIZATION.json's valid_dates -- DOWN, extend valid_dates to fix (not a restart-budget exhaustion, a stale authorization window)",
           "managed": true,
           "position_state": "FLAT",
@@ -562,8 +562,8 @@
             "expires": "2027-06-30",
             "state": "EXPIRED"
           },
-          "bar_age_sec": 178202.3,
-          "heartbeat_age_sec": 153004.0,
+          "bar_age_sec": 178802.4,
+          "heartbeat_age_sec": 153604.1,
           "last_alert": "2026-12-12T05:00:03Z watchdog[[contract]]: AUTH_EXPIRED -- 2026-12-12 not in runtime_mnqcont_lucid2/[contract].json's valid_dates -- DOWN, extend valid_dates to fix (not a restart-budget exhaustion, a stale authorization window)",
           "managed": true,
           "position_state": "FLAT",
@@ -583,8 +583,8 @@
             "expires": "2027-06-30",
             "state": "EXPIRED"
           },
-          "bar_age_sec": 178202.4,
-          "heartbeat_age_sec": 153005.1,
+          "bar_age_sec": 178802.5,
+          "heartbeat_age_sec": 153605.2,
           "last_alert": "2026-12-12T05:00:03Z watchdog[[contract]]: AUTH_EXPIRED -- 2026-12-12 not in runtime_mnqcont_lucid/[contract].json's valid_dates -- DOWN, extend valid_dates to fix (not a restart-budget exhaustion, a stale authorization window)",
           "managed": true,
           "position_state": "FLAT",
@@ -604,8 +604,8 @@
             "expires": "2027-06-30",
             "state": "EXPIRED"
           },
-          "bar_age_sec": 178202.3,
-          "heartbeat_age_sec": 153002.8,
+          "bar_age_sec": 178802.4,
+          "heartbeat_age_sec": 153603.0,
           "last_alert": "2026-12-12T05:00:03Z watchdog[t1]: AUTH_EXPIRED -- 2026-12-12 not in runtime_t1_lucid2/T1_LIVE_AUTHORIZATION.json's valid_dates -- DOWN, extend valid_dates to fix (not a restart-budget exhaustion, a stale authorization window)",
           "managed": true,
           "position_state": "FLAT",
@@ -625,8 +625,8 @@
             "expires": "2027-06-30",
             "state": "EXPIRED"
           },
-          "bar_age_sec": 178202.4,
-          "heartbeat_age_sec": 153003.8,
+          "bar_age_sec": 178802.5,
+          "heartbeat_age_sec": 153604.0,
           "last_alert": "2026-12-12T05:00:03Z watchdog[t1]: AUTH_EXPIRED -- 2026-12-12 not in runtime_t1_lucid/T1_LIVE_AUTHORIZATION.json's valid_dates -- DOWN, extend valid_dates to fix (not a restart-budget exhaustion, a stale authorization window)",
           "managed": true,
           "position_state": "FLAT",
@@ -646,8 +646,8 @@
             "expires": "2027-06-30",
             "state": "EXPIRED"
           },
-          "bar_age_sec": 2.4,
-          "heartbeat_age_sec": 3.3,
+          "bar_age_sec": 2.5,
+          "heartbeat_age_sec": 3.1,
           "last_alert": "2026-12-11T05:42:02Z watchdog[tom] resizing pid 3926758: qty 2 -> 4 (P2 sizing update)",
           "managed": true,
           "position_state": "FLAT",
@@ -664,8 +664,8 @@
             "expires": "2027-06-30",
             "state": "EXPIRED"
           },
-          "bar_age_sec": 2.4,
-          "heartbeat_age_sec": 3.4,
+          "bar_age_sec": 2.5,
+          "heartbeat_age_sec": 3.1,
           "last_alert": "2026-12-10T07:56:02Z watchdog[tom] killed pid 3925356: no bar received for 602s",
           "managed": true,
           "position_state": "FLAT",
@@ -1067,7 +1067,7 @@
       }
     }
   },
-  "data_as_of_utc": "2026-12-13T23:30:29.996249Z",
+  "data_as_of_utc": "2026-12-13T23:40:30.092733Z",
   "equity_curve": [
     {
       "cum_pnl_usd": -1968.6,
@@ -1157,7 +1157,7 @@
     "submit_to_fill_ms_median": null,
     "submit_to_fill_ms_p95": null
   },
-  "generated_at_utc": "2026-12-13T23:30:29.996249Z",
+  "generated_at_utc": "2026-12-13T23:40:30.092733Z",
   "guardian_transitions": [],
   "latency_health": {
     "bars_sampled": 0,
