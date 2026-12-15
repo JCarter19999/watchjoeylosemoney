@@ -1,7 +1,7 @@
 {
   "dashboard_extras": {
     "contract_distribution": {
-      "as_of_utc": "2026-12-15T14:40:29.476231Z",
+      "as_of_utc": "2026-12-15T14:50:29.353082Z",
       "legs": {
         "6j": {
           "controller": null,
@@ -362,7 +362,7 @@
         }
       ],
       "delay_minutes": 15,
-      "updated_at_utc": "2026-12-15T14:40:29Z"
+      "updated_at_utc": "2026-12-15T14:50:29Z"
     },
     "mes2r_leg": {
       "backfilled_trades": 0,
@@ -479,7 +479,7 @@
       "total_pnl_usd": 1824.42
     },
     "ops_health": {
-      "generated_at": "2026-12-15T14:40:02.119922+00:00",
+      "generated_at": "2026-12-15T14:50:02.130698+00:00",
       "legs": {
         "copier": {
           "auth": {
@@ -488,7 +488,7 @@
             "state": "VALID"
           },
           "bar_age_sec": null,
-          "heartbeat_age_sec": 7.5,
+          "heartbeat_age_sec": 29.8,
           "last_alert": null,
           "managed": true,
           "position_state": "UNKNOWN",
@@ -503,8 +503,8 @@
             "expires": "2027-06-30",
             "state": "VALID"
           },
-          "bar_age_sec": 121082.0,
-          "heartbeat_age_sec": 121082.4,
+          "bar_age_sec": 121682.1,
+          "heartbeat_age_sec": 121682.4,
           "last_alert": "2026-12-14T05:02:10Z watchdog[fade]: LIVE_BLOCK -- lucid sized qty '0' (/home/joey/market_structure_ml-live/live/runtime_lucid_sizing/lucid2.json:fade_qty) is not a positive integer (0 = vol too high / file missing) -- leg DOWN by design until a human clears it",
           "managed": true,
           "position_state": "FLAT",
@@ -523,8 +523,8 @@
             "expires": "2027-06-30",
             "state": "VALID"
           },
-          "bar_age_sec": 319202.0,
-          "heartbeat_age_sec": 294007.0,
+          "bar_age_sec": 319802.0,
+          "heartbeat_age_sec": 294607.0,
           "last_alert": "2026-12-12T05:00:03Z watchdog[fade]: AUTH_EXPIRED -- 2026-12-12 not in runtime_fade_lucid/FADE_LIVE_AUTHORIZATION.json's valid_dates -- DOWN, extend valid_dates to fix (not a restart-budget exhaustion, a stale authorization window)",
           "managed": true,
           "position_state": "FLAT",
@@ -559,8 +559,8 @@
             "expires": "2027-06-30",
             "state": "VALID"
           },
-          "bar_age_sec": 1.9,
-          "heartbeat_age_sec": 2.5,
+          "bar_age_sec": 2.0,
+          "heartbeat_age_sec": 2.2,
           "last_alert": "2026-12-12T05:00:03Z watchdog[[contract]]: AUTH_EXPIRED -- 2026-12-12 not in runtime_mnqcont_lucid2/[contract].json's valid_dates -- DOWN, extend valid_dates to fix (not a restart-budget exhaustion, a stale authorization window)",
           "managed": true,
           "position_state": "FLAT",
@@ -575,8 +575,8 @@
             "expires": "2027-06-30",
             "state": "VALID"
           },
-          "bar_age_sec": 319202.0,
-          "heartbeat_age_sec": 294004.7,
+          "bar_age_sec": 319802.0,
+          "heartbeat_age_sec": 294604.7,
           "last_alert": "2026-12-14T05:10:02Z watchdog[[contract]]: restart budget exhausted (5) -- DOWN, manual intervention required",
           "managed": true,
           "position_state": "FLAT",
@@ -595,8 +595,8 @@
             "expires": "2027-06-30",
             "state": "VALID"
           },
-          "bar_age_sec": 1.9,
-          "heartbeat_age_sec": 4.9,
+          "bar_age_sec": 2.0,
+          "heartbeat_age_sec": 4.1,
           "last_alert": "2026-12-14T14:33:00.700260+00:00 ENTRY ABANDONED 2026-12-14: contract_near_expiry:[contract]:4d",
           "managed": true,
           "position_state": "FLAT",
@@ -611,8 +611,8 @@
             "expires": "2027-06-30",
             "state": "VALID"
           },
-          "bar_age_sec": 319202.0,
-          "heartbeat_age_sec": 294003.4,
+          "bar_age_sec": 319802.0,
+          "heartbeat_age_sec": 294603.4,
           "last_alert": "2026-12-14T05:10:02Z watchdog[t1]: restart budget exhausted (5) -- DOWN, manual intervention required",
           "managed": true,
           "position_state": "FLAT",
@@ -631,8 +631,8 @@
             "expires": "2027-06-30",
             "state": "VALID"
           },
-          "bar_age_sec": 1.9,
-          "heartbeat_age_sec": 0.7,
+          "bar_age_sec": 2.0,
+          "heartbeat_age_sec": 0.4,
           "last_alert": "2026-12-11T05:42:02Z watchdog[tom] resizing pid 3926758: qty 2 -> 4 (P2 sizing update)",
           "managed": true,
           "position_state": "FLAT",
@@ -647,8 +647,8 @@
             "expires": "2027-06-30",
             "state": "VALID"
           },
-          "bar_age_sec": 63301.9,
-          "heartbeat_age_sec": 63278.4,
+          "bar_age_sec": 63901.9,
+          "heartbeat_age_sec": 63878.4,
           "last_alert": "2026-12-10T07:56:02Z watchdog[tom] killed pid 3925356: no bar received for 602s",
           "managed": true,
           "position_state": "FLAT",
@@ -1052,7 +1052,7 @@
       }
     }
   },
-  "data_as_of_utc": "2026-12-15T14:40:29.908553Z",
+  "data_as_of_utc": "2026-12-15T14:50:29.772660Z",
   "equity_curve": [
     {
       "cum_pnl_usd": -1968.6,
@@ -1142,7 +1142,7 @@
     "submit_to_fill_ms_median": null,
     "submit_to_fill_ms_p95": null
   },
-  "generated_at_utc": "2026-12-15T14:40:29.908553Z",
+  "generated_at_utc": "2026-12-15T14:50:29.772660Z",
   "guardian_transitions": [],
   "latency_health": {
     "bars_sampled": 0,
